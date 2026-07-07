@@ -33,7 +33,7 @@ Analyze how market sentiment (Fear/Greed) relates to trader behavior and perform
 
 ## How to Run
 
-1. Open the notebook in Google Colab or Jupyter Notebook.
+1. Open the notebook in Google Colab.
 2. Upload the required CSV datasets.
 3. Run all cells sequentially.
 
