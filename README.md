@@ -2,12 +2,12 @@
 
 ## Objective
 
-Analyze the relationship between Bitcoin Fear & Greed Index and trader performance using Python.
+Analyze how market sentiment (Fear/Greed) relates to trader behavior and performance on Hyperliquid. Your goal is to uncover patterns that could inform smarter trading strategies.
 
 ## Dataset
 
-- Fear & Greed Index Dataset
-- Historical Trader Dataset
+- Bitcoin Market Sentiment (Fear/Greed)
+- Historical Trader Data (Hyperliquid)
 
 ## Tools Used
 
