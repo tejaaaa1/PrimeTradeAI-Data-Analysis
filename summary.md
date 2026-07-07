@@ -1,4 +1,5 @@
 Methodology:
+
 The analysis was performed by cleaning and merging the Fear & Greed Index dataset with the historical trader dataset based on trading dates. Key metrics such as daily PnL, win rate, average trade size, trade frequency, and long/short ratio were calculated. These metrics were then analyzed across different market sentiment categories to understand trader behavior.
 
 Key Insights:
